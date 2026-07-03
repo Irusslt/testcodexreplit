@@ -1,0 +1,236 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Open Media Logic | Медиа, аналитика, коммуникации</title>
+    <meta
+      name="description"
+      content="Open Media Logic: медиа-стратегия, performance, аналитика, контент и коммуникации для растущих брендов."
+    >
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="#top" aria-label="Open Media Logic">
+        <span class="brand-mark">OML</span>
+        <span>Open Media Logic</span>
+      </a>
+      <nav class="nav" aria-label="Основная навигация">
+        <a href="#services">Услуги</a>
+        <a href="#planner">План</a>
+        <a href="#cases">Кейсы</a>
+        <a href="#contact">Контакты</a>
+      </nav>
+      <button class="icon-button menu-button" type="button" aria-label="Открыть меню" data-menu-button>
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </header>
+
+    <main id="top">
+      <section class="hero" aria-labelledby="hero-title">
+        <img class="hero-image" src="assets/strategy-room.png" alt="Командная работа над медиапланом и аналитической панелью">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+          <p class="eyebrow">Media strategy · Data · Growth</p>
+          <h1 id="hero-title">Open Media Logic</h1>
+          <p class="hero-copy">
+            Соединяем медиапланирование, контент, performance и аналитику в единую систему роста для брендов,
+            которым нужны измеримые коммуникации.
+          </p>
+          <div class="hero-actions">
+            <a class="button primary" href="#contact">Обсудить проект</a>
+            <button class="button secondary" type="button" data-open-chat>Написать в чат</button>
+          </div>
+        </div>
+        <aside class="signal-panel" aria-label="Сводка показателей">
+          <div>
+            <span>Campaign health</span>
+            <strong>94%</strong>
+          </div>
+          <div>
+            <span>Media efficiency</span>
+            <strong>+31%</strong>
+          </div>
+          <div>
+            <span>Live signals</span>
+            <strong>18</strong>
+          </div>
+        </aside>
+      </section>
+
+      <section class="section intro" aria-label="О компании">
+        <div>
+          <p class="eyebrow">Открытая логика медиа</p>
+          <h2>Стратегия, закупка и аналитика работают как одна команда.</h2>
+        </div>
+        <p>
+          Мы построили сайт как цифровой офис OML: посетитель может быстро понять экспертизу, оценить примерный
+          медиаплан, выбрать релевантный кейс и сразу начать текстовый диалог с командой.
+        </p>
+      </section>
+
+      <section class="section services" id="services" aria-labelledby="services-title">
+        <div class="section-heading">
+          <p class="eyebrow">Что внутри</p>
+          <h2 id="services-title">Функции для клиентов и команды</h2>
+        </div>
+        <div class="service-grid">
+          <article class="service-card">
+            <span class="service-icon">01</span>
+            <h3>Медиа-стратегия</h3>
+            <p>Аудит рынка, сегменты аудитории, каналы, KPI и логика распределения бюджета.</p>
+          </article>
+          <article class="service-card">
+            <span class="service-icon">02</span>
+            <h3>Performance-кампании</h3>
+            <p>Запуск, оптимизация и прозрачные отчеты по воронке, лидам и стоимости результата.</p>
+          </article>
+          <article class="service-card">
+            <span class="service-icon">03</span>
+            <h3>Контент и PR</h3>
+            <p>Редакционные форматы, инфоповоды, публикации и контроль репутационного поля.</p>
+          </article>
+          <article class="service-card">
+            <span class="service-icon">04</span>
+            <h3>Сквозная аналитика</h3>
+            <p>Дашборды, атрибуция, недельные выводы и понятные решения вместо набора графиков.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section planner" id="planner" aria-labelledby="planner-title">
+        <div class="planner-copy">
+          <p class="eyebrow">Быстрая оценка</p>
+          <h2 id="planner-title">Калькулятор медиаплана</h2>
+          <p>
+            Мини-виджет помогает клиенту за минуту прикинуть структуру бюджета и получить первый сценарий запуска.
+          </p>
+        </div>
+        <div class="planner-tool" aria-label="Калькулятор медиаплана">
+          <label>
+            Бюджет, $
+            <input type="range" min="5000" max="120000" step="5000" value="35000" data-budget>
+          </label>
+          <output class="budget-output" data-budget-output>$35 000</output>
+          <div class="plan-bars">
+            <div>
+              <span>Paid media</span>
+              <b data-paid>$17 500</b>
+              <i style="--bar: 50%"></i>
+            </div>
+            <div>
+              <span>Content</span>
+              <b data-content>$8 750</b>
+              <i style="--bar: 25%"></i>
+            </div>
+            <div>
+              <span>Analytics</span>
+              <b data-analytics>$5 250</b>
+              <i style="--bar: 15%"></i>
+            </div>
+            <div>
+              <span>Testing</span>
+              <b data-testing>$3 500</b>
+              <i style="--bar: 10%"></i>
+            </div>
+          </div>
+          <p class="planner-note" data-plan-note>Рекомендация: старт на 6 недель с двумя волнами креативов.</p>
+        </div>
+      </section>
+
+      <section class="section cases" id="cases" aria-labelledby="cases-title">
+        <div class="section-heading compact">
+          <p class="eyebrow">Кейсы</p>
+          <h2 id="cases-title">Подберите сценарий под задачу</h2>
+        </div>
+        <div class="case-tabs" role="tablist" aria-label="Фильтр кейсов">
+          <button class="tab active" type="button" data-case-filter="all">Все</button>
+          <button class="tab" type="button" data-case-filter="launch">Запуск</button>
+          <button class="tab" type="button" data-case-filter="growth">Рост</button>
+          <button class="tab" type="button" data-case-filter="brand">Бренд</button>
+        </div>
+        <div class="case-grid">
+          <article class="case-card" data-case="launch">
+            <span>Market entry</span>
+            <h3>Запуск нового продукта</h3>
+            <p>Карта каналов, тест креативов, первые лиды и отчет по юнит-экономике.</p>
+          </article>
+          <article class="case-card" data-case="growth">
+            <span>Conversion lift</span>
+            <h3>Ускорение продаж</h3>
+            <p>Оптимизация медиамикса, ретаргетинг и недельные решения по данным.</p>
+          </article>
+          <article class="case-card" data-case="brand">
+            <span>Reputation</span>
+            <h3>Сильное присутствие бренда</h3>
+            <p>PR, экспертный контент, мониторинг тональности и работа с инфоповодами.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section contact" id="contact" aria-labelledby="contact-title">
+        <div>
+          <p class="eyebrow">Старт проекта</p>
+          <h2 id="contact-title">Расскажите о задаче</h2>
+          <p>
+            Форма сохраняет заявку в интерфейсе прототипа, а чат помогает сразу уточнить бюджет, сроки и каналы.
+          </p>
+        </div>
+        <form class="lead-form" data-lead-form>
+          <label>
+            Имя
+            <input name="name" type="text" placeholder="Ваше имя" required>
+          </label>
+          <label>
+            Email
+            <input name="email" type="email" placeholder="name@company.com" required>
+          </label>
+          <label>
+            Задача
+            <select name="goal">
+              <option>Запуск кампании</option>
+              <option>Аудит медиаплана</option>
+              <option>Контент и PR</option>
+              <option>Сквозная аналитика</option>
+            </select>
+          </label>
+          <label>
+            Сообщение
+            <textarea name="message" rows="4" placeholder="Опишите продукт, рынок и сроки"></textarea>
+          </label>
+          <button class="button primary" type="submit">Отправить заявку</button>
+          <p class="form-status" data-form-status role="status"></p>
+        </form>
+      </section>
+    </main>
+
+    <button class="chat-launcher" type="button" data-chat-toggle aria-label="Открыть чат">
+      <span>Чат</span>
+    </button>
+
+    <section class="chat-widget" data-chat-widget aria-label="Текстовый чат с Open Media Logic" hidden>
+      <header>
+        <div>
+          <strong>Open Media Logic</strong>
+          <span>Обычно отвечает за пару минут</span>
+        </div>
+        <button class="icon-button" type="button" data-chat-close aria-label="Закрыть чат">×</button>
+      </header>
+      <div class="chat-messages" data-chat-messages>
+        <p class="message agent">Здравствуйте! Расскажите, какая у вас задача: запуск, рост продаж, PR или аналитика?</p>
+      </div>
+      <form class="chat-form" data-chat-form>
+        <input name="message" type="text" placeholder="Напишите сообщение" autocomplete="off" required>
+        <button type="submit">Отправить</button>
+      </form>
+    </section>
+
+    <script src="app.js"></script>
+  </body>
+</html>
